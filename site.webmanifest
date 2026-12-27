@@ -1,6 +1,6 @@
 {
-  "name": "Modern Curtains Arabia | مودرن كيرتنز أرابيا",
-  "short_name": "Modern Curtains Arabia",
+  "name": "تفصيل ستائر ومجالس",
+  "short_name": "ستائر ومجالس",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "/",
@@ -14,7 +14,7 @@
       "type": "image/png"
     },
     {
-      "src": "assets/images/modern-curtains-logo.png",
+      "src": "assets/images/logo-tafseel-satair-wa-majalis.png",
       "sizes": "512x512",
       "type": "image/png"
     }

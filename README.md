@@ -1,10 +1,13 @@
-# Modern Curtains Arabia – مودرن كيرتنز أرابيا
+# تفصيل ستائر ومجالس – moderncurtainsarabia.com
 
-Static website for **Modern Curtains Arabia** (تفصيل ستائر ومجالس), Riyadh.
+Static website for **تفصيل ستائر ومجالس** (curtain & majlis tailoring), Al Arid district (حي العارض), Riyadh.
+The business name must match the Google Business Profile name exactly (Arabic ي, not Persian ی).
 
 - Website: https://moderncurtainsarabia.com
 - Email: info@moderncurtainsarabia.com
 - Phone / WhatsApp: 055 695 1073 (+966 55 695 1073)
+- Location: حي العارض، الرياض
+- Logo source files: `assets/images/brand/`
 
 ## Pages
 | File | Content |

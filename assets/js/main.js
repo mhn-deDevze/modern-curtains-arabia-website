@@ -1,5 +1,5 @@
 /**
- * مودرن كيرتنز أرابيا | Modern Curtains Arabia – تفصيل ستائر ومجالس – الرياض
+ * تفصيل ستائر ومجالس – خياطة وتنجيد فاخر – حي العارض، الرياض
  * https://moderncurtainsarabia.com/
  * Phone: 0556951073 | WhatsApp: https://wa.me/966556951073 | info@moderncurtainsarabia.com
  */
@@ -209,7 +209,7 @@ function initContactForm() {
         return el && el.value ? el.value.trim() : '';
       };
       const lines = [
-        'طلب جديد من موقع مودرن كيرتنز أرابيا',
+        'طلب جديد من موقع تفصيل ستائر ومجالس',
         'الاسم: ' + val('[name="name"], #clientName'),
         'الجوال: ' + val('[name="phone"], #clientPhone'),
         'الخدمة: ' + val('[name="service"], #clientService'),

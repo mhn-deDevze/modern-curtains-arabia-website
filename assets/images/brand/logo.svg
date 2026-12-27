@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 120" width="100%" height="100%">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37" />
+      <stop offset="50%" stop-color="#AA7C11" />
+      <stop offset="100%" stop-color="#C5A059" />
+    </linearGradient>
+    <linearGradient id="darkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A1A1A" />
+      <stop offset="100%" stop-color="#2D3748" />
+    </linearGradient>
+  </defs>
+
+  <!-- Architectural Frame Emblem (No Rounded Corners) -->
+  <g transform="translate(10, 10)">
+    <!-- Outer Square -->
+    <rect x="0" y="0" width="100" height="100" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" />
+    <!-- Inner Diamond Pattern -->
+    <polygon points="50,10 90,50 50,90 10,50" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" opacity="0.7" />
+    <!-- Center Luxury Monogram Accent (Curtain / Majlis Architectural Icon) -->
+    <path d="M 30,35 L 70,35 M 35,35 C 35,55 45,65 50,75 C 55,65 65,55 65,35 M 50,35 L 50,85 M 30,85 L 70,85" fill="none" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="square" stroke-linejoin="miter" />
+    <!-- Small Geometric Corner Markers -->
+    <rect x="3" y="3" width="6" height="6" fill="url(#goldGrad)" />
+    <rect x="91" y="3" width="6" height="6" fill="url(#goldGrad)" />
+    <rect x="3" y="91" width="6" height="6" fill="url(#goldGrad)" />
+    <rect x="91" y="91" width="6" height="6" fill="url(#goldGrad)" />
+  </g>
+
+  <!-- Brand Typography (Arabic & Subtitle) -->
+  <g transform="translate(130, 25)">
+    <!-- Main Title -->
+    <text x="0" y="42" font-family="'Cairo', 'Tajawal', 'Amiri', sans-serif" font-size="32" font-weight="800" fill="#1A1A1A" letter-spacing="0">
+      تفصيل ستائر ومجالس
+    </text>
+    <!-- Subtitle / Tagline -->
+    <text x="0" y="72" font-family="'Tajawal', 'Cairo', sans-serif" font-size="15" font-weight="600" fill="#C5A059" letter-spacing="1">
+      خياطة فاخرة • تنجيد كنب • العارض - الرياض
+    </text>
+    <!-- Decorative Gold Divider Line -->
+    <line x1="0" y1="85" x2="330" y2="85" stroke="url(#goldGrad)" stroke-width="1.5" />
+  </g>
+</svg>
