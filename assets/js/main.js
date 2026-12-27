@@ -1,7 +1,7 @@
 /**
- * تفصيل ستائر ومجالس – خياطة وتنجيد فاخر – حي العارض، الرياض
+ * تفصيل ستائر ومجالس – خياطة وتنجيد فاخر – الرياض (RQGJ+6M4, 13253)
  * https://moderncurtainsarabia.com/
- * Phone: 0556951073 | WhatsApp: https://wa.me/966556951073 | info@moderncurtainsarabia.com
+ * Phone: 0541550019 | WhatsApp: https://wa.me/966541550019 | info@moderncurtainsarabia.com
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -197,7 +197,7 @@ function initGalleryLightbox() {
 }
 
 /* Contact Form Handler – sends the quote request to the business WhatsApp */
-const BUSINESS_WHATSAPP = '966556951073';
+const BUSINESS_WHATSAPP = '966541550019';
 
 function initContactForm() {
   const forms = document.querySelectorAll('form');

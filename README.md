@@ -1,12 +1,13 @@
 # تفصيل ستائر ومجالس – moderncurtainsarabia.com
 
-Static website for **تفصيل ستائر ومجالس** (curtain & majlis tailoring), Al Arid district (حي العارض), Riyadh.
+Static website for **تفصيل ستائر ومجالس** (curtain & majlis tailoring), Riyadh.
 The business name must match the Google Business Profile name exactly (Arabic ي, not Persian ی).
 
 - Website: https://moderncurtainsarabia.com
 - Email: info@moderncurtainsarabia.com
-- Phone / WhatsApp: 055 695 1073 (+966 55 695 1073)
-- Location: حي العارض، الرياض
+- Phone / WhatsApp: 054 155 0019 (+966 54 155 0019)
+- Address: RQGJ+6M4, Riyadh 13253 (Google Maps: https://maps.app.goo.gl/42nZPgmZyGDMsNBv5)
+- Hours: daily 09:00–23:30
 - Logo source files: `assets/images/brand/`
 
 ## Pages
@@ -24,7 +25,7 @@ The site is plain HTML/CSS/JS with no build step. Upload the repository contents
 web root of moderncurtainsarabia.com.
 
 ## Notes
-- The quote form opens WhatsApp (966556951073) with the customer's details already filled in.
+- The quote form opens WhatsApp (966541550019) with the customer's details already filled in.
 - For Google Workspace / Search Console meta-tag verification, paste the
   `google-site-verification` tag where it is marked in the `<head>` of `index.html`.
   A DNS TXT record also works and needs no code change.
