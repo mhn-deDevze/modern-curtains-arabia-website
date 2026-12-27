@@ -60,13 +60,17 @@
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"></noscript>
 
   <!-- Schema.org Structured Data (Google Business Profile aligned) -->
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "HomeGoodsStore",
+  "@type": [
+    "HomeGoodsStore",
+    "FurnitureStore"
+  ],
   "@id": "https://moderncurtainsarabia.com/#business",
   "name": "تفصيل ستائر ومجالس",
   "alternateName": "Tafseel Satair wa Majalis",
@@ -74,8 +78,9 @@
   "url": "https://moderncurtainsarabia.com/",
   "logo": "https://moderncurtainsarabia.com/assets/images/logo-tafseel-satair-wa-majalis.png",
   "image": [
-    "https://moderncurtainsarabia.com/assets/images/logo-tafseel-satair-wa-majalis.png",
-    "https://moderncurtainsarabia.com/assets/images/gallery/tafseel-satair-wa-majalis-shop-riyadh.webp"
+    "https://moderncurtainsarabia.com/assets/images/gallery/tafseel-satair-wa-majalis-shop-riyadh.webp",
+    "https://moderncurtainsarabia.com/assets/images/logo-tafseel-satair-wa-majalis-wordmark.png",
+    "https://moderncurtainsarabia.com/assets/images/logo-tafseel-satair-wa-majalis.png"
   ],
   "telephone": "+966541550019",
   "email": "info@moderncurtainsarabia.com",
@@ -238,7 +243,7 @@
         <div class="elementor-element elementor-element-8672c81 header-logo">
           <div class="elementor-widget-image">
             <a href="index.html" aria-label="تفصيل ستائر ومجالس">
-              <img src="assets/images/logo-emblem.png" alt="شعار تفصيل ستائر ومجالس" class="brand-logo-img" width="72" height="72" fetchpriority="high">
+              <img src="assets/images/logo-tafseel-satair-wa-majalis-wordmark.png" alt="تفصيل ستائر ومجالس – شعار" class="brand-logo-img brand-wordmark" width="1106" height="230" fetchpriority="high">
             </a>
           </div>
         </div>
@@ -274,11 +279,7 @@
   <div class="mobile-drawer-menu">
     <div class="drawer-top">
       <div class="drawer-brand-header">
-        <img src="assets/images/logo-emblem.png" alt="شعار تفصيل ستائر ومجالس" class="drawer-logo-img" width="48" height="48" loading="lazy" decoding="async">
-        <div class="drawer-brand-info">
-          <span class="drawer-brand-title">تفصيل ستائر ومجالس</span>
-          <span class="drawer-brand-desc">خياطة وتنجيد فاخر – الرياض</span>
-        </div>
+        <img src="assets/images/logo-tafseel-satair-wa-majalis-wordmark.png" alt="تفصيل ستائر ومجالس – شعار" class="drawer-logo-img brand-wordmark" width="1106" height="230" loading="lazy" decoding="async">
       </div>
       <button class="drawer-close-btn" aria-label="إغلاق">&times;</button>
     </div>
@@ -970,7 +971,7 @@
         <div class="footer-col brand-col">
           <div class="footer-logo-box">
             <a href="index.html">
-              <img src="assets/images/logo-tafseel-satair-wa-majalis.png" alt="شعار تفصيل ستائر ومجالس" class="footer-logo-img" width="80" height="80" loading="lazy" decoding="async">
+              <img src="assets/images/logo-tafseel-satair-wa-majalis-wordmark.png" alt="تفصيل ستائر ومجالس – شعار" class="footer-logo-img brand-wordmark" width="1106" height="230" loading="lazy" decoding="async">
             </a>
           </div>
           <p class="footer-logo-desc">

@@ -2160,3 +2160,48 @@ button, input, textarea, select {
 }
 
 
+
+/* ==========================================================================
+   NAME LOGO (wordmark) – replaces the round badge in header, drawer and footer
+   ========================================================================== */
+.brand-logo-img.brand-wordmark,
+.drawer-logo-img.brand-wordmark,
+.footer-logo-img.brand-wordmark {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  object-fit: contain;
+  animation: none !important;
+  background: transparent;
+}
+.brand-logo-img.brand-wordmark {
+  width: auto;
+  height: 60px;
+  max-width: 290px;
+  max-height: 60px;
+}
+.drawer-logo-img.brand-wordmark {
+  width: auto;
+  height: 48px;
+  max-width: 230px;
+}
+.footer-logo-img.brand-wordmark {
+  width: 100%;
+  height: auto;
+  max-width: 320px;
+  max-height: none;
+}
+.footer-logo-box a:hover .footer-logo-img.brand-wordmark,
+.header-logo a:hover .brand-logo-img.brand-wordmark {
+  transform: none;
+}
+@media (max-width: 1200px) {
+  .brand-logo-img.brand-wordmark { height: 50px; max-width: 240px; }
+}
+@media (max-width: 860px) {
+  .brand-logo-img.brand-wordmark { width: auto !important; height: 46px !important; max-width: 220px !important; max-height: 46px !important; }
+  .footer-logo-img.brand-wordmark { width: 100% !important; height: auto !important; max-width: 280px !important; }
+}
+@media (max-width: 480px) {
+  .brand-logo-img.brand-wordmark { width: auto !important; height: 40px !important; max-width: 190px !important; max-height: 40px !important; }
+}
