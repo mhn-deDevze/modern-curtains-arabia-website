@@ -1,5 +1,5 @@
 /**
- * تفصيل ستائر ومجالس – خياطة وتنجيد فاخر – الرياض (RQGJ+6M4, 13253)
+ * تفصیل ستاره کنب مجالس – خياطة وتنجيد فاخر – الرياض (RQGJ+6M4, 13253)
  * https://moderncurtainsarabia.com/
  * Phone: 0541550019 | WhatsApp: https://wa.me/966541550019 | info@moderncurtainsarabia.com
  */
@@ -209,7 +209,7 @@ function initContactForm() {
         return el && el.value ? el.value.trim() : '';
       };
       const lines = [
-        'طلب جديد من موقع تفصيل ستائر ومجالس',
+        'طلب جديد من موقع تفصیل ستاره کنب مجالس',
         'الاسم: ' + val('[name="name"], #clientName'),
         'الجوال: ' + val('[name="phone"], #clientPhone'),
         'الخدمة: ' + val('[name="service"], #clientService'),

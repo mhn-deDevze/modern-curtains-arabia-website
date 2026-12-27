@@ -1,7 +1,7 @@
-# تفصيل ستائر ومجالس – moderncurtainsarabia.com
+# تفصیل ستاره کنب مجالس – moderncurtainsarabia.com
 
-Static website for **تفصيل ستائر ومجالس** (curtain & majlis tailoring), Riyadh.
-The business name must match the Google Business Profile name exactly (Arabic ي, not Persian ی).
+Static website for **تفصیل ستاره کنب مجالس** (curtain & majlis tailoring), Riyadh.
+The business name matches the Google Business Profile name exactly: تفصیل ستاره کنب مجالس. If the profile name is ever corrected, change NAME_AR everywhere at the same time.
 
 - Website: https://moderncurtainsarabia.com
 - Email: info@moderncurtainsarabia.com
