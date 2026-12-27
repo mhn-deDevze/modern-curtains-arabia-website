@@ -25,5 +25,13 @@ web root of moderncurtainsarabia.com.
 - For Google Workspace / Search Console meta-tag verification, paste the
   `google-site-verification` tag where it is marked in the `<head>` of `index.html`.
   A DNS TXT record also works and needs no code change.
-- Photos in `assets/images/tentImages/` are placeholders and should be replaced with real
-  curtain and majlis photos (same file names, or update the paths).
+- Photos in `assets/images/gallery/` are placeholders from a previous project. Replace them with
+  real curtain and majlis photos and keep the same file names (the names are SEO keywords).
+
+## SEO / indexing checklist
+1. Deploy over HTTPS on `moderncurtainsarabia.com` (`.htaccess` forces https + non-www on Apache hosts).
+2. Google Search Console → add the **Domain** property and verify with the DNS TXT record.
+3. Sitemaps → submit `https://moderncurtainsarabia.com/sitemap.xml`.
+4. URL Inspection → request indexing for `/`, `/curtains.html`, `/majalis.html`, `/installation.html`, `/contact.html`.
+5. Add the website URL to the Google Business Profile.
+6. Test structured data at https://search.google.com/test/rich-results
